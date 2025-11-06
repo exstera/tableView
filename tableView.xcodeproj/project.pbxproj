@@ -9,21 +9,21 @@
 /* Begin PBXBuildFile section */
 		D18A717F2EBD179900EC4CDA /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D18A717E2EBD179900EC4CDA /* AppDelegate.swift */; };
 		D18A71812EBD179900EC4CDA /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D18A71802EBD179900EC4CDA /* SceneDelegate.swift */; };
-		D18A71832EBD179900EC4CDA /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D18A71822EBD179900EC4CDA /* ViewController.swift */; };
 		D18A71862EBD179900EC4CDA /* Base in Resources */ = {isa = PBXBuildFile; fileRef = D18A71852EBD179900EC4CDA /* Base */; };
 		D18A71882EBD179C00EC4CDA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D18A71872EBD179C00EC4CDA /* Assets.xcassets */; };
 		D18A718B2EBD179C00EC4CDA /* Base in Resources */ = {isa = PBXBuildFile; fileRef = D18A718A2EBD179C00EC4CDA /* Base */; };
+		D18A71932EBD188E00EC4CDA /* MainViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D18A71922EBD188E00EC4CDA /* MainViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		D18A717B2EBD179900EC4CDA /* tableView.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = tableView.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D18A717E2EBD179900EC4CDA /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		D18A71802EBD179900EC4CDA /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
-		D18A71822EBD179900EC4CDA /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		D18A71852EBD179900EC4CDA /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		D18A71872EBD179C00EC4CDA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		D18A718A2EBD179C00EC4CDA /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		D18A718C2EBD179C00EC4CDA /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D18A71922EBD188E00EC4CDA /* MainViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -57,8 +57,8 @@
 			isa = PBXGroup;
 			children = (
 				D18A717E2EBD179900EC4CDA /* AppDelegate.swift */,
+				D18A71922EBD188E00EC4CDA /* MainViewController.swift */,
 				D18A71802EBD179900EC4CDA /* SceneDelegate.swift */,
-				D18A71822EBD179900EC4CDA /* ViewController.swift */,
 				D18A71842EBD179900EC4CDA /* Main.storyboard */,
 				D18A71872EBD179C00EC4CDA /* Assets.xcassets */,
 				D18A71892EBD179C00EC4CDA /* LaunchScreen.storyboard */,
@@ -138,7 +138,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D18A71832EBD179900EC4CDA /* ViewController.swift in Sources */,
+				D18A71932EBD188E00EC4CDA /* MainViewController.swift in Sources */,
 				D18A717F2EBD179900EC4CDA /* AppDelegate.swift in Sources */,
 				D18A71812EBD179900EC4CDA /* SceneDelegate.swift in Sources */,
 			);
